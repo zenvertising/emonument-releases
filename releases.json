@@ -72,6 +72,20 @@
   "updates": [
     {
       "channel": "production",
+      "groupId": "2088f2e4-2452-4dc1-bb53-e8d4f999990a",
+      "summary": "Fișe legate între ele, toate tipurile de fișă, mai multe detalii la fotografii și ecrane noi.",
+      "notes": [
+        "Tableta afișează acum toate tipurile de fișă.",
+        "Puteți lega o fișă de alte fișe. Din legătură puteți deschide fișa legată sau puteți crea una nouă.",
+        "La fiecare fotografie vedeți data, locul și aparatul cu care a fost făcută și puteți alege tipul fotografiei.",
+        "Punctele adăugate pe hartă se trimit imediat pe server.",
+        "Puteți trimite la verificare mai multe secțiuni deodată.",
+        "Ecranele principale au un aspect nou.",
+        "Înregistrările șterse din formular se șterg corect și pe server."
+      ]
+    },
+    {
+      "channel": "production",
       "groupId": "fcb1ae88-1ac6-4f39-a59e-16c86e5157db",
       "summary": "Fiecare salvare locală este confirmată acum în formularul secțiunii, iar căutarea funcționează și fără diacritice.",
       "notes": [
