@@ -2,6 +2,16 @@
   "runtimes": [
     {
       "channel": "production",
+      "runtimeVersion": "0.15.0",
+      "summary": "Mesajele în care aplicația cere permisiuni sunt acum în română. Aplicația trebuie reinstalată de pe site.",
+      "notes": [
+        "Când aplicația cere acces la cameră, la fotografii sau la locație, explicația apare în română.",
+        "Aplicația nu mai cere acces la microfon sau la Face ID, pe care nu le folosește.",
+        "Este o versiune nouă a aplicației: instalați-o de pe acest site când apare mesajul „Versiune nouă disponibilă”. Fișele și datele rămân pe tabletă."
+      ]
+    },
+    {
+      "channel": "production",
       "runtimeVersion": "0.13.0",
       "summary": "Rezolvă blocarea capturii foto și a galeriei pe Android, plus îmbunătățiri la secțiuni și la ecranul de autentificare.",
       "notes": [
@@ -70,6 +80,16 @@
     }
   ],
   "updates": [
+    {
+      "channel": "production",
+      "groupId": "5e586766-8a78-4409-bc4e-b538c35761b5",
+      "summary": "Mesajele în care aplicația cere permisiuni sunt acum în română. Aplicația trebuie reinstalată de pe site.",
+      "notes": [
+        "Când aplicația cere acces la cameră, la fotografii sau la locație, explicația apare în română.",
+        "Aplicația nu mai cere acces la microfon sau la Face ID, pe care nu le folosește.",
+        "Este o versiune nouă a aplicației: instalați-o de pe acest site când apare mesajul „Versiune nouă disponibilă”. Fișele și datele rămân pe tabletă."
+      ]
+    },
     {
       "channel": "production",
       "groupId": "2088f2e4-2452-4dc1-bb53-e8d4f999990a",
